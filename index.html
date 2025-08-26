@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khen thưởng Huy chương Vàng</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #FFD700, #FFF8DC);
+        text-align: center;
+        padding: 50px;
+        margin: 0;
+    }
+    .certificate {
+        background: #fff;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        max-width: 700px;
+        margin: auto;
+        position: relative;
+        overflow: hidden;
+    }
+    .certificate::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: conic-gradient(#FFD700, #FFA500, #FFD700);
+        animation: rotate 6s linear infinite;
+        z-index: 0;
+        opacity: 0.1;
+    }
+    @keyframes rotate {
+        100% { transform: rotate(360deg); }
+    }
+    .content {
+        position: relative;
+        z-index: 1;
+    }
+    h1 {
+        font-size: 40px;
+        color: #DAA520;
+        margin-bottom: 10px;
+    }
+    h2 {
+        font-size: 30px;
+        color: #444;
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 22px;
+        color: #333;
+        margin: 10px 0;
+    }
+    .medal {
+        width: 120px;
+        margin: 20px auto;
+        display: block;
+    }
+    .highlight {
+        font-weight: bold;
+        color: #DAA520;
+    }
+</style>
+</head>
+<body>
+    <div class="certificate">
+        <div class="content">
+            <img class="medal" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Gold_medal_icon.svg/800px-Gold_medal_icon.svg.png" alt="Huy chương vàng">
+            <h1>VINH DANH THÀNH TÍCH</h1>
+            <h2>Huy chương Vàng - Chạy Việt Dã 20km</h2>
+            <p><span class="highlight">Họ và tên:</span> Lâm Thanh Hải</p>
+            <p><span class="highlight">Lớp:</span> 12A3</p>
+            <p><span class="highlight">Trường:</span> THPT Phan Thanh Giản</p>
+            <p>Xin chúc mừng bạn đã đạt thành tích xuất sắc!</p>
+        </div>
+    </div>
+</body>
+</html>
